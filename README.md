@@ -31,6 +31,9 @@ An exploratory data analysis project focused on understanding retail sales, prof
 - February recorded the lowest monthly sales.
 - Further findings are documented in the notebook.
 
+## Dataset
+Sample Superstore dataset used for educational and exploratory data analysis.
+Source: https://public.tableau.com/app/learn/sample-data
 ## How to Run
 Open `Sales_Data_Analysis.ipynb` in Google Colab and upload the dataset when prompted.
 
